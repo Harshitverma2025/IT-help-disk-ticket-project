@@ -26,6 +26,13 @@ bash run_all.sh            # runs everything below in order
 | 5 | `tests/test_pipeline.py` | `reports/test_results.csv` |
 | 6 | Power BI Desktop | follow `powerbi/README.md` (you build the `.pbix`) |
 
+## Live Web Dashboard
+Run the interactive SQLite-backed dashboard locally:
+```bash
+python src/dashboard.py --host 127.0.0.1 --port 8501
+```
+![Live Help-Desk Dashboard Overview](reports/figures/dashboard_live_overview.png)
+
 ## Folder structure
 ```
 data/raw, data/clean      sql/schema.sql, sql/queries.sql      src/*.py      tests/test_pipeline.py
