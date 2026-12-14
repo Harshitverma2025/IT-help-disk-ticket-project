@@ -1,0 +1,51 @@
+ticket_id,created_at,closed_at,priority,category,channel,agent_id,requester_dept,reopen_count,satisfaction,reject_reason
+TKT-04421,2026-03-30 22:59:00,,High,Hardware,Email,A006,Marketing,0,4.0,created_at after data cut-off
+TKT-00644,2026-01-23 14:59:00,,Low,Network,Email,A013,Legal,0,3.0,created_at after data cut-off
+TKT-01229,2026-03-17 00:59:00,,Critical,Software,Portal,A002,HR,0,2.0,created_at after data cut-off
+TKT-01882,2026-02-11 01:59:00,,Medium,Printer,Portal,A009,Marketing,0,1.0,created_at after data cut-off
+TKT-03323,2026-01-20 22:59:00,,Medium,Access/Login,Email,A008,Engineering,0,5.0,created_at after data cut-off
+TKT-04815,2026-02-05 00:59:00,,Medium,Software,Chat,A002,Operations,0,,created_at after data cut-off
+TKT-03409,2026-01-05 00:59:00,,Medium,Hardware,Portal,A012,Operations,1,,created_at after data cut-off
+TKT-00023,2026-01-21 22:59:00,,Low,Access/Login,Email,A009,Operations,0,4.0,created_at after data cut-off
+TKT-03306,2026-03-25 05:59:00,,Low,Security,Portal,A010,Finance,1,2.0,created_at after data cut-off
+TKT-03779,2026-03-08 22:59:00,,Medium,Software,Phone,A002,HR,0,2.0,created_at after data cut-off
+TKT-00349,2026-03-24 14:59:00,,Critical,Network,Phone,A011,Marketing,0,5.0,created_at after data cut-off
+TKT-01084,2026-02-02 12:59:00,,Medium,Security,Email,A007,Legal,0,4.0,created_at after data cut-off
+TKT-00807,2026-02-21 17:59:00,,Low,Access/Login,Email,A006,Sales,0,3.0,created_at after data cut-off
+TKT-02942,2026-02-12 16:59:00,,Low,Email,Portal,A002,Marketing,0,1.0,created_at after data cut-off
+TKT-03701,2026-02-27 09:59:00,,High,Network,Phone,A009,Legal,1,4.0,created_at after data cut-off
+TKT-00202,2026-02-03 05:59:00,,Medium,Security,Portal,A010,HR,0,4.0,created_at after data cut-off
+TKT-03970,2026-01-15 10:59:00,,Medium,Network,Phone,A005,Legal,1,,created_at after data cut-off
+TKT-01983,2026-02-12 02:59:00,,Low,Security,Portal,A015,Sales,0,4.0,created_at after data cut-off
+TKT-01795,2026-03-04 17:59:00,,Medium,Hardware,Email,A002,HR,1,3.0,created_at after data cut-off
+TKT-03511,2026-01-28 06:59:00,,Medium,Access/Login,Phone,A002,Legal,0,,created_at after data cut-off
+TKT-02771,2025-02-24 05:47:00,2025-02-23 06:47:00,Medium,Email,Chat,A007,Engineering,0,,closed_at earlier than created_at
+TKT-01198,2025-09-02 08:04:00,2025-09-02 05:04:00,Medium,Access/Login,Phone,A011,Marketing,0,5.0,closed_at earlier than created_at
+TKT-02381,2025-11-03 10:00:00,2025-11-02 21:00:00,Critical,Network,Portal,A014,Operations,0,,closed_at earlier than created_at
+TKT-00070,2025-06-09 12:59:00,2025-06-09 10:59:00,Medium,Access/Login,Portal,A002,Operations,0,4.0,closed_at earlier than created_at
+TKT-01860,2025-04-01 07:21:00,2025-03-30 17:21:00,Medium,Access/Login,Portal,A012,HR,0,4.0,closed_at earlier than created_at
+TKT-03013,2025-10-03 14:18:00,2025-10-03 10:18:00,Low,Access/Login,Phone,A001,Marketing,0,,closed_at earlier than created_at
+TKT-04220,2025-09-10 08:01:00,2025-09-08 18:01:00,Medium,Software,Phone,A004,HR,0,1.0,closed_at earlier than created_at
+TKT-02005,2025-02-06 17:43:00,2025-02-06 13:43:00,Medium,Printer,Portal,A002,Legal,0,4.0,closed_at earlier than created_at
+TKT-04495,2025-04-04 07:31:00,2025-04-03 13:31:00,Medium,Security,Portal,A012,Engineering,0,3.0,closed_at earlier than created_at
+TKT-04321,2025-10-24 15:01:00,2025-10-23 14:01:00,Medium,Network,Portal,A005,Engineering,0,,closed_at earlier than created_at
+TKT-01128,2025-09-10 00:11:00,2025-09-08 03:11:00,Medium,Hardware,Portal,A009,HR,0,4.0,closed_at earlier than created_at
+TKT-03659,2025-11-14 13:37:00,2025-11-12 19:37:00,Low,Security,Portal,A009,HR,0,4.0,closed_at earlier than created_at
+TKT-02280,2025-08-30 15:10:00,2025-08-29 05:10:00,Critical,Hardware,Portal,A009,Finance,0,,closed_at earlier than created_at
+TKT-00390,2025-11-04 18:00:00,2025-11-03 23:00:00,Medium,Software,Portal,A003,Operations,2,3.0,closed_at earlier than created_at
+TKT-03309,2025-08-12 10:46:00,2025-08-11 10:46:00,High,Network,Email,A007,Marketing,0,,closed_at earlier than created_at
+TKT-01199,2025-04-11 11:15:00,2025-04-11 09:15:00,High,Software,Phone,A004,HR,0,3.0,closed_at earlier than created_at
+TKT-04371,2025-04-09 17:59:00,2025-04-08 10:59:00,Low,Email,Portal,A007,Legal,0,4.0,closed_at earlier than created_at
+TKT-02336,2025-09-11 18:53:00,2025-09-09 23:53:00,Medium,Email,Phone,A003,Engineering,0,4.0,closed_at earlier than created_at
+TKT-02271,2025-08-22 17:13:00,2025-08-20 19:13:00,Medium,Hardware,Chat,A011,Engineering,0,,closed_at earlier than created_at
+TKT-04517,2025-06-05 17:47:00,2025-06-05 10:47:00,Low,Network,Chat,A008,Legal,0,3.0,closed_at earlier than created_at
+TKT-03599,2025-12-11 11:28:00,2025-12-10 04:28:00,Medium,Printer,Email,A004,Legal,0,5.0,closed_at earlier than created_at
+TKT-01224,2025-08-29 08:11:00,2025-08-27 14:11:00,Medium,Printer,Email,A012,Sales,0,2.0,closed_at earlier than created_at
+TKT-04457,2025-02-18 09:21:00,2025-02-16 22:21:00,High,Access/Login,Phone,A007,Legal,0,,closed_at earlier than created_at
+TKT-00990,2025-10-15 12:54:00,2025-10-15 00:54:00,Low,Hardware,Portal,A008,Marketing,0,4.0,closed_at earlier than created_at
+TKT-02564,2025-07-10 11:36:00,2025-07-09 12:36:00,High,Network,Portal,A011,HR,1,3.0,closed_at earlier than created_at
+TKT-04586,2025-10-06 17:13:00,2025-10-05 15:13:00,Medium,Software,Email,A008,Engineering,0,5.0,closed_at earlier than created_at
+TKT-04613,2025-09-08 14:59:00,2025-09-07 07:59:00,High,Network,Portal,A007,Marketing,0,4.0,closed_at earlier than created_at
+TKT-04200,2025-01-31 12:36:00,2025-01-30 09:36:00,Low,Software,Phone,A011,Operations,0,5.0,closed_at earlier than created_at
+TKT-01803,2025-02-13 12:32:00,2025-02-12 05:32:00,Medium,Printer,Portal,A004,Legal,1,2.0,closed_at earlier than created_at
+TKT-00767,2025-03-05 10:54:00,2025-03-03 21:54:00,Medium,Software,Email,,Engineering,0,,closed_at earlier than created_at

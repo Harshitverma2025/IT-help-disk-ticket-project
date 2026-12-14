@@ -1,0 +1,275 @@
+{
+  "generated_at": "2026-12-11 10:21",
+  "raw_rows": 5075,
+  "rejected_rows": 50,
+  "rejected_by_reason": {
+    "closed_at earlier than created_at": 30,
+    "created_at after data cut-off": 20
+  },
+  "duplicate_rows_removed": 75,
+  "total_tickets": 4950,
+  "closed_tickets": 4881,
+  "open_tickets": 69,
+  "avg_resolution_hours": 24.92,
+  "median_resolution_hours": 16.4,
+  "p90_resolution_hours": 56.02,
+  "sla_breaches": 1370,
+  "sla_breach_pct": 28.07,
+  "sla_compliance_pct": 71.93,
+  "reopen_rate_pct": 7.84,
+  "avg_satisfaction": 3.77,
+  "satisfaction_responses": 3479,
+  "weekend_ticket_share_pct": 7.25,
+  "by_priority": {
+    "Critical": {
+      "tickets": 239,
+      "avg_resolution_hours": 3.99,
+      "sla_breaches": 89,
+      "sla_breach_pct": 37.24
+    },
+    "High": {
+      "tickets": 981,
+      "avg_resolution_hours": 7.51,
+      "sla_breaches": 332,
+      "sla_breach_pct": 33.84
+    },
+    "Medium": {
+      "tickets": 2423,
+      "avg_resolution_hours": 20.49,
+      "sla_breaches": 684,
+      "sla_breach_pct": 28.23
+    },
+    "Low": {
+      "tickets": 1238,
+      "avg_resolution_hours": 51.44,
+      "sla_breaches": 265,
+      "sla_breach_pct": 21.41
+    }
+  },
+  "by_category": {
+    "Hardware": {
+      "tickets": 699,
+      "avg_resolution_hours": 36.23,
+      "sla_breaches": 354,
+      "sla_breach_pct": 50.64
+    },
+    "Network": {
+      "tickets": 673,
+      "avg_resolution_hours": 31.18,
+      "sla_breaches": 272,
+      "sla_breach_pct": 40.42
+    },
+    "Security": {
+      "tickets": 284,
+      "avg_resolution_hours": 29.65,
+      "sla_breaches": 109,
+      "sla_breach_pct": 38.38
+    },
+    "Software": {
+      "tickets": 1209,
+      "avg_resolution_hours": 24.01,
+      "sla_breaches": 340,
+      "sla_breach_pct": 28.12
+    },
+    "Printer": {
+      "tickets": 518,
+      "avg_resolution_hours": 25.45,
+      "sla_breaches": 144,
+      "sla_breach_pct": 27.8
+    },
+    "Email": {
+      "tickets": 532,
+      "avg_resolution_hours": 19.85,
+      "sla_breaches": 76,
+      "sla_breach_pct": 14.29
+    },
+    "Access/Login": {
+      "tickets": 966,
+      "avg_resolution_hours": 14.65,
+      "sla_breaches": 75,
+      "sla_breach_pct": 7.76
+    }
+  },
+  "by_channel": {
+    "Chat": {
+      "tickets": 688,
+      "avg_resolution_hours": 24.82,
+      "sla_breaches": 203,
+      "sla_breach_pct": 29.51
+    },
+    "Email": {
+      "tickets": 1185,
+      "avg_resolution_hours": 24.35,
+      "sla_breaches": 322,
+      "sla_breach_pct": 27.17
+    },
+    "Phone": {
+      "tickets": 1038,
+      "avg_resolution_hours": 23.68,
+      "sla_breaches": 274,
+      "sla_breach_pct": 26.4
+    },
+    "Portal": {
+      "tickets": 1970,
+      "avg_resolution_hours": 25.95,
+      "sla_breaches": 571,
+      "sla_breach_pct": 28.98
+    }
+  },
+  "volume_by_category_all": {
+    "Software": 1221,
+    "Access/Login": 976,
+    "Hardware": 708,
+    "Network": 686,
+    "Email": 541,
+    "Printer": 527,
+    "Security": 291
+  },
+  "open_by_priority": {
+    "Critical": 4,
+    "High": 7,
+    "Medium": 36,
+    "Low": 22
+  },
+  "weekday": {
+    "tickets": 4525.0,
+    "avg_resolution_hours": 24.18,
+    "sla_breach_pct": 26.67
+  },
+  "weekend": {
+    "tickets": 356.0,
+    "avg_resolution_hours": 34.34,
+    "sla_breach_pct": 45.79
+  },
+  "not_reopened": {
+    "tickets": 4504.0,
+    "avg_resolution_hours": 23.78,
+    "sla_breach_pct": 25.64
+  },
+  "reopened": {
+    "tickets": 377.0,
+    "avg_resolution_hours": 38.6,
+    "sla_breach_pct": 57.03
+  },
+  "monthly_tickets": {
+    "2025-01": 507,
+    "2025-02": 401,
+    "2025-03": 420,
+    "2025-04": 408,
+    "2025-05": 368,
+    "2025-06": 371,
+    "2025-07": 405,
+    "2025-08": 375,
+    "2025-09": 490,
+    "2025-10": 441,
+    "2025-11": 377,
+    "2025-12": 387
+  },
+  "peak_month": {
+    "month": "2025-01",
+    "tickets": 507
+  },
+  "quietest_month": {
+    "month": "2025-05",
+    "tickets": 368
+  },
+  "monthly_breach_pct": {
+    "2025-01": 27.35,
+    "2025-02": 26.72,
+    "2025-03": 28.74,
+    "2025-04": 29.31,
+    "2025-05": 29.7,
+    "2025-06": 23.98,
+    "2025-07": 28.18,
+    "2025-08": 34.85,
+    "2025-09": 26.39,
+    "2025-10": 26.44,
+    "2025-11": 32.53,
+    "2025-12": 23.35
+  },
+  "worst_breach_month": {
+    "month": "2025-08",
+    "sla_breach_pct": 34.85
+  },
+  "busiest_hour": {
+    "hour": 10,
+    "tickets": 464
+  },
+  "busiest_weekday": {
+    "day": "Mon",
+    "tickets": 1011
+  },
+  "agent_fastest_3": [
+    {
+      "agent_name": "Saanvi Reddy",
+      "tickets": 317.0,
+      "avg_resolution_hours": 22.86,
+      "sla_breach_pct": 27.44
+    },
+    {
+      "agent_name": "Tara Desai",
+      "tickets": 312.0,
+      "avg_resolution_hours": 22.87,
+      "sla_breach_pct": 26.28
+    },
+    {
+      "agent_name": "Vihaan Nair",
+      "tickets": 329.0,
+      "avg_resolution_hours": 23.19,
+      "sla_breach_pct": 28.88
+    }
+  ],
+  "agent_slowest_3": [
+    {
+      "agent_name": "Riya Malhotra",
+      "tickets": 329.0,
+      "avg_resolution_hours": 27.56,
+      "sla_breach_pct": 27.36
+    },
+    {
+      "agent_name": "Ananya Iyer",
+      "tickets": 316.0,
+      "avg_resolution_hours": 27.47,
+      "sla_breach_pct": 27.22
+    },
+    {
+      "agent_name": "Arjun Kapoor",
+      "tickets": 318.0,
+      "avg_resolution_hours": 26.66,
+      "sla_breach_pct": 30.82
+    }
+  ],
+  "agents_ranked": 15,
+  "breach_drivers_ranked": {
+    "category": {
+      "spread_pp": 42.88,
+      "highest": "Hardware",
+      "highest_pct": 50.64,
+      "lowest_pct": 7.76
+    },
+    "reopened or not": {
+      "spread_pp": 31.39,
+      "highest": "Reopened",
+      "highest_pct": 57.03,
+      "lowest_pct": 25.64
+    },
+    "day type (weekend/weekday)": {
+      "spread_pp": 19.12,
+      "highest": "Weekend",
+      "highest_pct": 45.79,
+      "lowest_pct": 26.67
+    },
+    "priority": {
+      "spread_pp": 15.83,
+      "highest": "Critical",
+      "highest_pct": 37.24,
+      "lowest_pct": 21.41
+    },
+    "channel": {
+      "spread_pp": 3.11,
+      "highest": "Chat",
+      "highest_pct": 29.51,
+      "lowest_pct": 26.4
+    }
+  }
+}

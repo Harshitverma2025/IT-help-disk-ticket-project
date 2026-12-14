@@ -1,0 +1,14 @@
+step,issue,rows_affected,action,rows_remaining
+0,Raw rows loaded,5075,none,5075
+1,Exact duplicate rows,75,dropped (kept first),5000
+2,Duplicate ticket_id after step 1 (conflicting copies),0,none found,5000
+3,"Priority text not in canonical form (case/space/alias e.g. P1, urgent)",199,mapped to Critical/High/Medium/Low,5000
+4,Priority values that could not be mapped,0,none,5000
+5,created_at in non-ISO format (dd-Mon-yyyy HH:MM),200,parsed with second format,5000
+6,Unparseable created_at / priority,0,quarantined,5000
+7,created_at after cut-off 2025-12-31,20,quarantined,4980
+8,closed_at earlier than created_at,30,quarantined,4950
+9,Missing agent_id,59,set to A000 (Unassigned),4950
+10,Open tickets (no closed_at),69,kept; excluded from resolution time and SLA metrics,4950
+11,Missing satisfaction score,1471,left blank; averages ignore blanks,4950
+12,FINAL clean rows written,4950,tickets_clean.csv,4950

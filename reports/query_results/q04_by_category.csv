@@ -1,0 +1,8 @@
+category,tickets,avg_resolution_hours,breaches,sla_breach_pct
+Hardware,699,36.23,354,50.64
+Network,673,31.18,272,40.42
+Security,284,29.65,109,38.38
+Software,1209,24.01,340,28.12
+Printer,518,25.45,144,27.8
+Email,532,19.85,76,14.29
+Access/Login,966,14.65,75,7.76

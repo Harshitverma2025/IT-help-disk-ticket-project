@@ -1,0 +1,3 @@
+ticket_type,tickets,avg_resolution_hours,sla_breach_pct
+Not reopened,4504,23.78,25.64
+Reopened,377,38.6,57.03
